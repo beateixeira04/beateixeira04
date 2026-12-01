@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Beatriz Teixeira</h1>
-<h3 align="center">I'm a student at Instituto Superior Técnico, currently in the third year of Computer Science and Engineering!</h3>
+<h3 align="center">I'm a student at Instituto Superior Técnico, currently in the first year of my masters in Computer Science and Engineering!</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=beateixeira04&label=Profile%20views&color=0e75b6&style=flat" alt="beateixeira04" /> </p>
 
